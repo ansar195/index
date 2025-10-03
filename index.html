@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps World</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; line-height: 1.6; }
+    header {
+      background:#222; color:#fff; padding:20px;
+      text-align:center; position:sticky; top:0; z-index:1000;
+    }
+    nav a {
+      color:#fff; margin:0 15px; text-decoration:none; font-weight:bold;
+    }
+    nav a:hover { text-decoration:underline; }
+
+    .hero {
+      background:url('https://picsum.photos/1200/500?tech') no-repeat center/cover;
+      color:white; text-align:center; padding:100px 20px;
+    }
+    .hero h1 { font-size:3em; margin:0; }
+    .hero p { font-size:1.2em; }
+
+    section { padding:40px 20px; max-width:1000px; margin:auto; }
+
+    .tools-grid {
+      display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+      gap:20px;
+    }
+    .tool {
+      background:#f4f4f4; padding:20px; border-radius:10px;
+      text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .pipeline {
+      background:#e8f7ff; padding:20px; border-radius:10px;
+    }
+    .pipeline-step {
+      margin:10px 0; padding:10px; background:white;
+      border-left:5px solid #007bff;
+    }
+
+    footer {
+      background:#222; color:#fff; text-align:center; padding:20px;
+      margin-top:30px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🚀 DevOps World</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#tools">Tools</a>
+    <a href="#pipeline">CI/CD Pipeline</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Welcome to DevOps</h1>
+  <p>Bridging the gap between Development and Operations</p>
+</section>
+
+<section id="about">
+  <h2>About DevOps</h2>
+  <p>
+    DevOps is a set of practices that combines software development (Dev) and IT operations (Ops). 
+    Its goal is to shorten the development lifecycle while delivering features, fixes, and updates 
+    frequently in close alignment with business objectives.
+  </p>
+</section>
+
+<section id="tools">
+  <h2>Popular DevOps Tools</h2>
+  <div class="tools-grid">
+    <div class="tool">🐧 Linux</div>
+    <div class="tool">🐳 GitHub</div>
+    <div class="tool">☸️ Docker</div>
+    <div class="tool">☁️ AWS / Azure</div>
+    <div class="tool">📊 Prometheus</div>
+    <div class="tool">📈 Grafana</div>
+  </div>
+</section>
+<section id="pipeline">
+  <h2>CI/CD Pipeline</h2>
+  <div class="pipeline">
+    <div class="pipeline-step">1️⃣ Code → Developers write code & push to Git</div>
+    <div class="pipeline-step">2️⃣ Build → Jenkins builds application</div>
+    <div class="pipeline-step">3️⃣ Test → Automated tests run</div>
+    <div class="pipeline-step">4️⃣ Deploy → Docker/Kubernetes deploys to servers</div>
+    <div class="pipeline-step">5️⃣ Monitor → Prometheus & Grafana monitor apps</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: devops@example.com</p>
+  <p>GitHub: <a href="https://github.com/" target="_blank">ansarbloggerexpert@gmail.com</a></p>
+</section>
+
+<footer>
+  <p>© 2025 DevOps World | Built by ANSAR Devops team</p>
+</footer>
+
+</body>
+</html>
